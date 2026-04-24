@@ -1,0 +1,104 @@
+.nav-item {
+  margin: 8px;
+  padding: 4px 8px;
+  background-color: rgb(105, 3, 3);
+  border-radius: 15px;
+  transition: 0.4s ease;
+}
+
+.nav-item:hover {
+  background-color: rgb(233, 216, 60);
+  border-radius: 25px;
+}
+
+.nav-item a {
+  color: white;
+  font-weight: bolder;
+}
+
+
+.hover-border {
+  position: relative;
+  padding: 15px;
+  display: inline-block;
+}
+
+.hover-border::before,
+.hover-border::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 0;
+  border: 2px solid transparent;
+  transition: all 0.6s ease;
+}
+
+/* Top + Left */
+.hover-border::before {
+  top: 0;
+  left: 0;
+}
+
+/* Bottom + Right */
+.hover-border::after {
+  bottom: 0;
+  right: 0;
+}
+
+.hover-border:hover::before {
+  width: 100%;
+  height: 100%;
+  border-top-color: green;
+  border-left-color: green;
+}
+
+.hover-border:hover::after {
+  width: 100%;
+  height: 100%;
+  border-bottom-color: red;
+  border-right-color: red;
+}
+
+.justify-text {
+  text-align: justify;
+  font-size: 17px;
+}
+
+.heading-pic {
+  filter: brightness(50%);
+  position: relative;
+}
+
+.heading-text {
+  position: absolute;
+  left: 575px;
+  top: 180px;
+  color: white;
+  font-size: 30px;
+  font-weight: bolder;
+  text-decoration: none;
+  border-bottom: 3px solid rgb(105, 3, 3);
+  cursor: default;
+}
+
+.card {
+  transition: .4s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(2, 158, 93, 0.623);
+  transform: translateY(-10px);
+}
+
+.pic-hover {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.pic-hover img {
+  transition: 0.4s ease;
+}
+
+.pic-hover:hover img {
+  transform: scale(1.2);
+}
